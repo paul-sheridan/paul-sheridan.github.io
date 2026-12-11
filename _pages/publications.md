@@ -14,9 +14,9 @@ L. Mahmood, **P. Sheridan**, P. Faroughi, K. Grewal, and A. A. Farooque (2026). 
 
 Y. Guo, Z. Ahmed, **P. Sheridan**, and A. A. Farooque (2026). "Greedy-Gnorm: A gradient matrix norm-based method for attention head pruning". <i>Machine Learning</i> (Revision requested). GitHub repository at <a href="https://github.com/Sheridan-Stable/greedy-gnorm" target="_blank" rel="noopener"> GitHub</a>.
 
-U. Lai, D. C. P. Lewis, **P. Sheridan**, G. S. Randhawa, A. A. Farooque (2026). "A comparative analysis of lexical diversity in human-written and large language model-emulated text using Heaps’ law". <i>PLOS One</i> (Under review). GitHub repository at <a href="https://github.com/Sheridan-Stable/heaps-law-llm" target="_blank" rel="noopener"> GitHub</a>.
+U. Lai, D. C. P. Lewis, **P. Sheridan**, G. S. Randhawa, A. A. Farooque (2026). "A comparative analysis of lexical diversity in human-written and large language model-emulated text using Heaps’ law". <i>PLOS One</i> (Revision requested). GitHub repository at <a href="https://github.com/Sheridan-Stable/heaps-law-llm" target="_blank" rel="noopener"> GitHub</a>.
 
-S. Sarria Hurtado, **P. Sheridan**, T. Mullen, U. Lai, T. Onodera, G. S. Randhawa, A. A. Farooque (2025). "A heuristic approach to term dispersion quantification with applications to domain-specific terminology extraction". <i>Natural Language Processing</i> (Revision requested). GitHub repository at <a href="https://github.com/Sheridan-Stable/bursty-term-measure" target="_blank" rel="noopener"> GitHub</a>.
+S. Sarria Hurtado, **P. Sheridan**, T. Mullen, U. Lai, T. Onodera, G. S. Randhawa, A. A. Farooque (2025). "A heuristic approach to term dispersion quantification with applications to domain-specific terminology extraction". <i>Natural Language Processing</i> (Under review). GitHub repository at <a href="https://github.com/Sheridan-Stable/bursty-term-measure" target="_blank" rel="noopener"> GitHub</a>.
 
 Journal articles 
 ------
