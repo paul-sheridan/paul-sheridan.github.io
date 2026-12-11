@@ -21,11 +21,11 @@ S. Sarria Hurtado, **P. Sheridan**, T. Mullen, U. Lai, T. Onodera, G. S. Randhaw
 Journal articles 
 ------
 
-M. Karbasi, M. Jamei, F. Imtiaz, A. A. Farooque, **P. Sheridan**, and M. Ali, “Forecasting drought across Canada using a hybrid machine learning approach: A national perspective for adaptations and early warning systems,” Computers and Electronics in Agriculture, p. 112 544, 2026. Full text available at <a href="https://www.sciencedirect.com/science/article/pii/S0168169926011427" target="_blank" rel="noopener"> Computers and Electronics in Agriculture</a>.
-
 Z. Ahmed, **P. Sheridan**, M. McIsaac, A. A. Farooque (2026). "Common TF–IDF variants arise as key components in the test statistic of a penalized likelihood-ratio test for word burstiness,". <i>Discover Computing</i>, 29(274). Full text available at <a href="https://link.springer.com/article/10.1007/s10791-026-10090-4" target="_blank" rel="noopener"> Discover Computing</a>. Preprint available at <a href="https://arxiv.org/abs/2604.00672" target="_blank" rel="noopener"> arXiv</a>.
 
 M. Diykh, M. Ali, A. A. Farooque, A. Al-Naemi, R. Malekian, H. Afzaal, G. S. Randhawa, **P. Sheridan**, T. J. Esau (2026). "Drone-based RGB to thermal image translation: A novel approach for non-destructive crop monitoring". <i>Expert Systems with Applications</i>, 318: 132061. Full text available at <a href="https://doi.org/10.1016/j.eswa.2026.132061" target="_blank" rel="noopener"> Expert Systems with Applications</a>.
+
+M. Karbasi, M. Jamei, F. Imtiaz, A. A. Farooque, **P. Sheridan**, and M. Ali, “Forecasting drought across Canada using a hybrid machine learning approach: A national perspective for adaptations and early warning systems,” Computers and Electronics in Agriculture, p. 112 544, 2026. Full text available at <a href="https://www.sciencedirect.com/science/article/pii/S0168169926011427" target="_blank" rel="noopener"> Computers and Electronics in Agriculture</a>.
 
 N. Visser Solisa, **P. Sheridan**, M. Onsjö, A. van Cranenburgh, F. Pianzola (2026). "A classification benchmark based on the Literary Theme Ontology". <i>Journal of Open Digital Humanities</i>, 12: 31. Full text available at <a href="https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.480" target="_blank" rel="noopener"> Journal of Open Digital Humanities</a>.
 
